@@ -95,6 +95,17 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      <section className="section-tight">
+        <div className="container">
+          <article className="card">
+            <p className="eyebrow">Avenra insights</p>
+            <h2 style={{ fontSize: "clamp(1.4rem, 2.5vw, 2rem)", marginTop: 12 }}>Still Running Your Business on Excel and WhatsApp? Start With One Custom App</h2>
+            <p style={{ marginTop: 12 }}>Learn how to connect your orders, inventory, and payments with one practical custom application.</p>
+            <Link href="/blog/excel-whatsapp-custom-app" className="btn btn-ghost" style={{ marginTop: 20 }}>Read the article →</Link>
+          </article>
+        </div>
+      </section>
+
       <section style={{ padding: "80px 0" }}>
         <div className="container">
           <div className="cta-band bg-navy reveal is-visible">
